@@ -9,12 +9,7 @@ A simple, fast, and easy-to-use CashBook application to help you record your dai
 👉 **Download the latest APK from the Releases page**
 
 **Latest Version:**  
-https://github.com/viwiancarvalho24-cell/cashbook/releases/latest
-
-Or go to:
-
-**Releases**
-(https://github.com/viwiancarvalho24-cell/cashbook/releases/latest)
+(https://github.com/viwiancarvalho24-cell/cashbook/releases/latest)](https://github.com/viwiancarvalho24-cell/cashbook-/releases/tag/v1.0)
 
 ---
 
@@ -95,4 +90,4 @@ This project is licensed under the MIT License.
 
 ➡️ **Download the latest APK here:**
 
-(https://github.com/viwiancarvalho24-cell/cashbook/releases/latest)
+(https://github.com/viwiancarvalho24-cell/cashbook-/releases/tag/v1.0)
