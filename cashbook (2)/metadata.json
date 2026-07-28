@@ -1,0 +1,6 @@
+{
+  "name": "Cash Tracker",
+  "description": "A simple offline physical cash tracker and daily balance logging app for INR currency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
