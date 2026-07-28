@@ -91,4 +91,4 @@ This project is licensed under the MIT License.
 
 ➡️ **Download the latest APK here:**
 
-(https://github.com/viwiancarvalho24-cell/cashbook-/releases/tag/v1.0)
+[(https://github.com/viwiancarvalho24-cell/cashbook/releases/latest)](https://github.com/viwiancarvalho24-cell/cashbook-/releases/tag/v1.0)]
